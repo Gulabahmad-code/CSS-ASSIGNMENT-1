@@ -1,0 +1,16 @@
+body {
+  background-color: rgba(135, 47, 47, 0.1);
+}
+.container {
+  width: 2000px;
+  height: 1500px;
+  opacity: 0.8;
+  background-image: url(logo.png);
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+  background-position: center;
+}
+h1 {
+  color: rgb(47, 10, 10);
+}
